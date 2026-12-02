@@ -1,36 +1,46 @@
 ## Hi there 👋 It's me Aslam
-# 👨‍💻 Ahmed Aslam M | AI Engineer | LLM & ML Specialist
-🎓 **B.Tech AI and Data Science** @ **Crescent University** Graduated
+# 👨‍💻 Ahmed Aslam M | AI Engineer | Agentic AI & LLM Systems
+🎓 **B.Tech AI and Data Science** @ **Crescent Institute of Science and Technology** (Graduated 2025)  
 📍 Chennai, Tamil Nadu  
 <img align="right" width="320" height="240" src="https://i.pinimg.com/originals/18/a4/94/18a4949fc9c8067172d3b96e302e7097.gif">  
 
-I’m an AI Engineer specializing in **Agentic AI systems, LLM pipelines, Multimodal RAG, and Computer Vision deployments**.  
-I build **production-grade AI systems** that scale — from intelligent agents to cloud-based ML platforms.
+I’m an AI Engineer specializing in **Agentic AI systems, LLM pipelines, Multimodal RAG, and Vision-Language Models**.  
+I build **production-grade AI systems** that scale, from intelligent agents to cloud-based ML platforms.
 
+🔹 Currently at **Detect Technologies**, optimizing VLM-based safety-compliance detection for an enterprise product  
 🔹 Passionate about **autonomous AI systems**  
 🔹 Strong in **system design + ML engineering**  
 🔹 Comfortable working from **model → API → Cloud → User**
-- 🤝 Open to collaborations in **ML / AI / DL / Computer Vision**
+- 🤝 Open to collaborations in **Agentic AI / LLMs / Computer Vision**
 - 💼 Looking for opportunities where I can contribute meaningfully to innovation and growth
 - 📫 Reach me at:  
-  [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/ahmed-aslam-m-65546a268)  
+  [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/ahmed-aslamm-65546a268)  
   [<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>](mailto:2828aslam@gmail.com)
 - 😄 Pronouns: Techie
 ---
 
 ## 🔥 Expertise Areas
 
-- 🧠 Agentic AI, OpenAI Assistants, Multi-Agent Systems
+- 🧠 Agentic AI, OpenAI Agents SDK, Multi-Agent Systems, MCP
 - 🗂️ Retrieval-Augmented Generation (RAG)
-- 🎥 Multimodal AI (Text | Voice | Video)
-- 👁️ Computer Vision & OCR
+- 👁️ Vision-Language Models (VLMs), Computer Vision & OCR
+- ✍️ Prompt Engineering, Prompt Optimization & Model Evaluation
+- 🎥 Multimodal AI (Text | Voice | Image | Video)
 - ☁️ Cloud ML (AWS, GCP, GPU deployments)
 - 🛠️ MLOps & API Engineering
 ---
 
 ### 💼 Experience
 
-- **ML Full Stack Developer Intern – HUM1AI (Remote)**  
+- **AI Engineer Intern – Detect Technologies (Chennai)** | Sep 2026 – Present  
+ 👁️ Optimizing **VLM-based safety-compliance detection** across multiple client use cases for an enterprise product  
+ 📉 Cut false-positive predictions by **42%** through prompt optimization, and compared prompting vs. fine-tuned models  
+ 🎯 Took a safety-goggles use case from **~33% to 8% false positives at 72% recall** using an in-house prompt-finetuning framework  
+ 🔁 Extended that framework to support multiple LLM providers (**OpenRouter, AWS Bedrock**)  
+ 🧪 Benchmarked alternative VLMs and built an evaluation platform for repeatable model comparison  
+ 🎥 Extended detection from images to **video** with a multi-frame alert rule  
+
+- **ML Full Stack Developer Intern – HUM1AI (Remote)** | Dec 2024 – Jan 2026  
  🧠 Architected and deployed **multi-agent AI systems**  
  🔗 Built custom **MCP servers** for enterprise automation  
  📚 Designed **multimodal RAG pipelines** (text, video, audio)  
@@ -40,7 +50,7 @@ I build **production-grade AI systems** that scale — from intelligent agents t
  🔐 Implemented **OAuth authentication** systems  
  🎤 Built AI avatars and speech interfaces using **ElevenLabs**
 
-- **AI & ML Engineer Intern – Tamizh (Govt. Startup)**  
+- **AI & ML Engineer Intern – Tamizh (TN Startup)** | Jun 2024 – Sep 2026  
   🕶️ Developed real-time object detection for smart specs  
   🈳 Built multilingual OCR (Tamil, Hindi, Telugu, English) using EasyOCR  
   🖐️ Hand gesture cursor control with Mediapipe  
@@ -48,7 +58,19 @@ I build **production-grade AI systems** that scale — from intelligent agents t
 
 ---
 
-### 🚀 Publication Works
+### 🚀 Featured Projects
+
+🤖 **AFDE: Autonomous Financial Decision Engine**  
+  ➤ 4 concurrent agents (Fundamental, Insider, Macro, Sentiment) on 5 MCP servers with live market data  
+  ➤ Self-reflection loop, Bull vs. Bear debate engine and explainable BUY/HOLD/SELL verdicts  
+
+📄 **Vexigent: Multimodal AI Document Intelligence Platform**  
+  ➤ RAG over PDF, image, audio and video with a provider-agnostic LLM interface  
+  ➤ ~40% better retrieval precision with reranking and query rewriting  
+
+---
+
+### 📚 Publication Works
 
 🧏‍♂️ **ISL Gesture Recognition & 3D Avatar** *(IEEE Published 🔗 https://ieeexplore.ieee.org/document/11041851)*
 -
@@ -101,6 +123,9 @@ I build **production-grade AI systems** that scale — from intelligent agents t
   <img height="50" src="https://img.icons8.com/color/48/power-bi-2021.png"/>
   <img height="50" src="https://img.icons8.com/color/48/tableau-software.png"/>
   <img height="50" src="https://img.icons8.com/color/48/github.png"/>
+  <img height="50" src="https://img.icons8.com/color/48/gitlab.png"/>
+  <img height="50" src="https://img.icons8.com/color/48/linux.png"/>
+  <img height="50" src="https://img.icons8.com/color/48/docker.png"/>
   <img height="50" src="https://d1.awsstatic.com/product-marketing/IronMan/AWS-service-icon_sagemaker.5ccec16f16a04ed56cb1d7f02dcdada8de261923.png"/>
 </div>
 
@@ -110,5 +135,3 @@ I build **production-grade AI systems** that scale — from intelligent agents t
 ---
 
 ✨ *Always curious. Always building. Always improving.*
-
-
