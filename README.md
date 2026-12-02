@@ -1,10 +1,11 @@
 ## Hi there 👋 It's me Aslam
 # 👨‍💻 Ahmed Aslam M | AI Engineer | Agentic AI & LLM Systems
+<table>
+<tr>
+<td valign="top">
+
 🎓 **B.Tech AI and Data Science** @ **Crescent Institute of Science and Technology** (Graduated 2025)  
-📍 Chennai, Tamil Nadu   
-
-
-<img align="right" width="320" height="240" src="https://i.pinimg.com/originals/18/a4/94/18a4949fc9c8067172d3b96e302e7097.gif">  
+📍 Chennai, Tamil Nadu  
 
 I’m an AI Engineer specializing in **Agentic AI systems, LLM pipelines, Multimodal RAG, and Vision-Language Models**.  
 I build **production-grade AI systems** that scale, from intelligent agents to cloud-based ML platforms.
@@ -16,9 +17,20 @@ I build **production-grade AI systems** that scale, from intelligent agents to c
 - 🤝 Open to collaborations in **Agentic AI / LLMs / Computer Vision**
 - 💼 Looking for opportunities where I can contribute meaningfully to innovation and growth
 - 📫 Reach me at:  
-  [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/ahmed-aslamm-65546a268)  
+  [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/ahmed-aslam-m-65546a268)  
   [<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>](mailto:2828aslam@gmail.com)
 - 😄 Pronouns: Techie
+
+</td>
+<td width="40"></td>
+<td valign="middle">
+
+<img width="320" height="240" src="https://i.pinimg.com/originals/18/a4/94/18a4949fc9c8067172d3b96e302e7097.gif">
+
+</td>
+</tr>
+</table>
+
 ---
 
 ## 🔥 Expertise Areas
