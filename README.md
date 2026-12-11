@@ -47,28 +47,28 @@ I build **production-grade AI systems** that scale, from intelligent agents to c
 ### 💼 Experience
 
 - **AI Engineer Intern – Detect Technologies (Chennai)** | Sep 2026 – Present  
- 👁️ Optimizing **VLM-based safety-compliance detection** across multiple client use cases for an enterprise product  
- 📉 Cut false-positive predictions by **42%** through prompt optimization, and compared prompting vs. fine-tuned models  
- 🎯 Took a safety-goggles use case from **~33% to 8% false positives at 72% recall** using an in-house prompt-finetuning framework  
- 🔁 Extended that framework to support multiple LLM providers (**OpenRouter, AWS Bedrock**)  
- 🧪 Benchmarked alternative VLMs and built an evaluation platform for repeatable model comparison  
- 🎥 Extended detection from images to **video** with a multi-frame alert rule  
+  Optimizing **VLM-based safety-compliance detection** across multiple client use cases for an enterprise product  
+  Cut false-positive predictions by **42%** through prompt optimization, and compared prompting vs. fine-tuned models  
+  Took a safety-goggles use case from **~33% to 8% false positives at 72% recall** using an in-house prompt-finetuning framework  
+  Extended that framework to support multiple LLM providers (**OpenRouter, AWS Bedrock**)  
+  Benchmarked alternative VLMs and built an evaluation platform for repeatable model comparison  
+  Extended detection from images to **video** with a multi-frame alert rule  
 
 - **ML Full Stack Developer Intern – HUM1AI (Remote)** | Dec 2024 – Jan 2026  
- 🧠 Architected and deployed **multi-agent AI systems**  
- 🔗 Built custom **MCP servers** for enterprise automation  
- 📚 Designed **multimodal RAG pipelines** (text, video, audio)  
- ⚡ Built scalable APIs using **FastAPI & Flask**  
- ☁️ Optimized LLM infrastructure on **AWS EC2 & GPU cloud**  
- 📞 Built **Twilio-based AI customer support agents**  
- 🔐 Implemented **OAuth authentication** systems  
- 🎤 Built AI avatars and speech interfaces using **ElevenLabs**
+  Architected and deployed **multi-agent AI systems**  
+  Built custom **MCP servers** for enterprise automation  
+  Designed **multimodal RAG pipelines** (text, video, audio)  
+   Built scalable APIs using **FastAPI & Flask**  
+  Optimized LLM infrastructure on **AWS EC2 & GPU cloud**  
+  Built **Twilio-based AI customer support agents**  
+  Implemented **OAuth authentication** systems  
+  Built AI avatars and speech interfaces using **ElevenLabs**
 
 - **AI & ML Engineer Intern – Tamizh (TN Startup)** | Jun 2024 – Sep 2026  
   🕶️ Developed real-time object detection for smart specs  
-  🈳 Built multilingual OCR (Tamil, Hindi, Telugu, English) using EasyOCR  
-  🖐️ Hand gesture cursor control with Mediapipe  
-  📊 Trained and fine-tuned models on custom datasets
+   Built multilingual OCR (Tamil, Hindi, Telugu, English) using EasyOCR  
+   Hand gesture cursor control with Mediapipe  
+   Trained and fine-tuned models on custom datasets
 
 ---
 
